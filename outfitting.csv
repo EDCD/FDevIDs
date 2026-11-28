@@ -1057,6 +1057,8 @@ id,symbol,category,name,mount,guidance,ship,class,rating,entitlement
 128935982,Hpt_DumbfireMissileRack_Fixed_Small_Advanced,hardpoint,Advanced Missile Rack,Fixed,Dumbfire,,1,B,
 128935983,Hpt_DumbfireMissileRack_Fixed_Medium_Advanced,hardpoint,Advanced Missile Rack,Fixed,Dumbfire,,2,B,
 128975719,Int_PlanetApproachSuite_Advanced,internal,Advanced Planetary Approach Suite,,,,1,I,ELITE_HORIZONS_V_PLANETARY_LANDINGS
+128957069,Int_CorrosionProofCargoRack_Size5_Class1,internal,Corrosion Resistant Cargo Rack,,,,5,E,ELITE_HORIZONS_V_PLANETARY_LANDINGS
+128957070,Int_CorrosionProofCargoRack_Size6_Class1,internal,Corrosion Resistant Cargo Rack,,,,6,E,ELITE_HORIZONS_V_PLANETARY_LANDINGS
 129001921,Int_MultiDroneControl_Mining_Size3_Class1,internal,Mining Multi Limpet Controller,,,,3,E,
 129001922,Int_MultiDroneControl_Mining_Size3_Class3,internal,Mining Multi Limpet Controller,,,,3,C,
 129001923,Int_MultiDroneControl_Operations_Size3_Class3,internal,Operations Multi Limpet Controller,,,,3,C,
