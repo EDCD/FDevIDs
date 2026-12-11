@@ -1,6 +1,9 @@
 id,name
-$GAlAXY_MAP_INFO_state_anarchy;,Anarchy
+$GAlAXY_MAP_INFO_state_anarchy;,Un-Policed
 $GALAXY_MAP_INFO_state_lawless;,Lawless
+$GALAXY_MAP_SECURITY_high_criminal;,High Criminal
+$GALAXY_MAP_SECURITY_low_criminal;,Low Criminal
+$GALAXY_MAP_SECURITY_medium_criminal;,Medium Criminal
 $SYSTEM_SECURITY_high;,High
 $SYSTEM_SECURITY_low;,Low
 $SYSTEM_SECURITY_medium;,Medium
