@@ -1242,3 +1242,8 @@ id,symbol,category,name,mount,guidance,ship,class,rating,entitlement
 129046189,Hpt_BeamLaser_Fixed_Huge,mercgear,Overloaded Beam Laser,Fixed,,,4,A,
 129046190,Hpt_BasicMissileRack_Fixed_Large,mercgear,Exposing Missiles,Fixed,Seeker,,3,A,
 129051593,Int_LargeCargoRack_Size6_Class1,internal,Mk II Cargo Rack,,,,6,D,
+129051872,MediumSmuggler01_Armour_Grade1,standard,Lightweight Alloy,,,Copperhead,1,C,ELITE_V_MEDIUM_SMUGGLER_01
+129051873,MediumSmuggler01_Armour_Grade2,standard,Reinforced Alloy,,,Copperhead,1,B,ELITE_V_MEDIUM_SMUGGLER_01
+129051874,MediumSmuggler01_Armour_Grade3,standard,Military Grade Composite,,,Copperhead,1,A,ELITE_V_MEDIUM_SMUGGLER_01
+129051875,MediumSmuggler01_Armour_Mirrored,standard,Mirrored Surface Composite,,,Copperhead,1,A,ELITE_V_MEDIUM_SMUGGLER_01
+129051876,MediumSmuggler01_Armour_Reactive,standard,Reactive Surface Composite,,,Copperhead,1,A,ELITE_V_MEDIUM_SMUGGLER_01
